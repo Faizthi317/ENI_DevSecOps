@@ -55,3 +55,18 @@ Configuration globale de l’utilisateur Git :
 git config --global user.email "thibault.mesmin@maif.fr"
 git config --global user.name "Thibault Mesmin"
 ```
+
+Installation de l’outil Trivy (scanner de vulnérabilités dépendance) :
+Téléchargement du paquet Debian depuis le dépôt officiel GitHub :
+```bash
+wget https://github.com/aquasecurity/trivy/releases/download/v0.68.2/trivy_0.68.2_Linux-64bit.deb
+```
+Installation de Trivy à l’aide du gestionnaire de paquets apt :
+```bash
+sudo apt install ./trivy_0.68.2_Linux-64bit.deb
+```
+Analyse le code + les dépendances du dossier courant :
+```bash
+trivy fs .
+```
+
