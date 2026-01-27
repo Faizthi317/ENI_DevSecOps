@@ -45,3 +45,6 @@ curl -s -X PUT http://127.0.0.1:8000/tasks/1 \
 ```bash
 curl -i -X DELETE http://127.0.0.1:8000/tasks/1
 ```
+
+### Doc pour le TP
+https://github.com/marketplace/actions/pre-commit
